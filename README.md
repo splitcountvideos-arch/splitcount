@@ -7,6 +7,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `battle_royale.py` battle-royale (`STEER=.. EAT=.. python3 generator/battle_royale.py OUT SEED BITE TAKE0 [--long]`)
   - `escape_rings.py` escape the spinning rings (`GAP=45 python3 generator/escape_rings.py OUT SEED [--long] [--dry]`)
   - `crown_survival.py` crown survival / lava arc (`python3 generator/crown_survival.py OUT SEED N GROW [--dry]`; seed search via --dry)
+  - `sound_barrier.py` speeds up every bounce until Mach 1 (`V0=10 RATE=1.25 python3 generator/sound_barrier.py OUT SEED [--long] [--dry]`; long: `PXA=750 PXB=600 V0=5 RATE=1.045 … --long`)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
 - `assets/` – profile picture, banner, watermark
@@ -42,6 +43,8 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
 | 2026-11-25 | TikTok long: crown survival, 80 balls, 69 s, final duel from 1:00, crown WINS at 65.4 s (seed 721, grow 180) | EN |
 | 2026-11-26 | [simple] Snake ball: touching its own tail = game over, tail grows each bounce – short 19 s, dies at 16.2 s (G=400 GROW=90 seed 7) – `generator/tail_snake.py` | EN |
 | 2026-11-26 | [simple] TikTok long: snake ball, can it survive 1:00? 65 s, 24 close calls, dies at 1:00.87 (GROW=30 seed 7) | EN |
+| 2026-11-29 | [simple] Sound barrier: ball gets 25% faster every bounce – Mach 1 (1,235 km/h) at 16.1 s, 22 bounces – short 19 s – `generator/sound_barrier.py` | EN |
+| 2026-11-29 | [simple] TikTok long: 4.5% faster per bounce, sound barrier before 1:00? 64 s, Mach 1 at 59.2 s (126 bounces, V0=5 PXA=750 PXB=600 seed 2) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
