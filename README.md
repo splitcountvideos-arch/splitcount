@@ -48,6 +48,8 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
 | 2026-11-29 | [simple] TikTok long: 4.5% faster per bounce, sound barrier before 1:00? 64 s, Mach 1 at 59.2 s (126 bounces, V0=5 PXA=750 PXB=600 seed 2) | EN |
 | 2026-11-30 | [simple] Floor smash: every bounce cracks the floor, 10 floors (glass → diamond) – short 17 s, all 10 in 13.3 s, 22 bounces (G=4000 HOP=300 HPS=1,1,2,2,2,2,3,3,3,3 seed 1) – `generator/floor_smash.py` (Marley pick) | EN |
 | 2026-11-30 | [simple] TikTok long: floor smash, 10 floors before 1:00? 64 s, diamond breaks at 59.53 s, 65 bounces (G=2600 HOP=320 HPS=3,4,5,6,6,7,8,9,10,12 seed 9) (Marley pick) | EN |
+| 2026-12-01 | [complex] Wall paint war: 8 country balls paint the circle wall on every bounce – short 20.5 s (17 s game), TUR wins 26.9% vs GER 24.4%, lead flip at 16.8 s (seed 4) – `generator/wall_paint.py` (Marley pick) | EN |
+| 2026-12-01 | [complex] TikTok long: wall paint, who owns most wall at 1:00? 65 s, IND 20.7% vs JPN 20.0%, last lead flip 59.7 s (seed 4) (Marley pick) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
