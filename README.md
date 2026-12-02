@@ -9,6 +9,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `crown_survival.py` crown survival / lava arc (`python3 generator/crown_survival.py OUT SEED N GROW [--dry]`; seed search via --dry)
   - `sound_barrier.py` speeds up every bounce until Mach 1 (`V0=10 RATE=1.25 python3 generator/sound_barrier.py OUT SEED [--long] [--dry]`; long: `PXA=750 PXB=600 V0=5 RATE=1.045 … --long`)
   - `floor_smash.py` every bounce cracks the floor, 10 floors of stronger materials (`G=4000 HOP=300 HPS=1,1,2,... python3 generator/floor_smash.py OUT SEED [--long] [--dry]`)
+  - `wall_trap.py` every bounce leaves a wall, free space shrinks until trapped (`SPEED=300 python3 generator/wall_trap.py OUT 1 [--dry]`; long: `LIFE=3.5 SPEED=300 … OUT 30 --long`, walls vanish after LIFE s)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
 - `assets/` – profile picture, banner, watermark
@@ -50,6 +51,8 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
 | 2026-11-30 | [simple] TikTok long: floor smash, 10 floors before 1:00? 64 s, diamond breaks at 59.53 s, 65 bounces (G=2600 HOP=320 HPS=3,4,5,6,6,7,8,9,10,12 seed 9) (Marley pick) | EN |
 | 2026-12-01 | [complex] Wall paint war: 8 country balls paint the circle wall on every bounce – short 20.5 s (17 s game), TUR wins 26.9% vs GER 24.4%, lead flip at 16.8 s (seed 4) – `generator/wall_paint.py` (Marley pick) | EN |
 | 2026-12-01 | [complex] TikTok long: wall paint, who owns most wall at 1:00? 65 s, IND 20.7% vs JPN 20.0%, last lead flip 59.7 s (seed 4) (Marley pick) | EN |
+| 2026-12-02 | [simple] Wall trap: every bounce leaves a wall – trapped at 13.97 s, 20 walls – short 17 s (SPEED=300 seed 1) – `generator/wall_trap.py` (Marley pick) | EN |
+| 2026-12-02 | [simple] TikTok long: wall trap, walls vanish after 3.5 s – free until 1:00? 68 s, 2 escapes, survives 1:00, trapped at 63.47 s (LIFE=3.5 SPEED=300 seed 30) (Marley pick) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
@@ -69,6 +72,7 @@ Living notes on what works. Update after every weekly review and every comment s
 - 2026-11-24: TikTok shows 0 views on API-posted videos (new account posted via scheduler from day 1 → likely flagged). Warm-up until 2026-12-01: Marley uses TikTok normally 10–15 min/day; TikTok posts go out with autoPublish=false (Metricool push → Marley posts in the TikTok app, optionally adds a trending sound at low volume). Re-evaluate on 2026-12-02.
 - EXPERIMENT 2026-11-26 → 2026-12-02 (simple vs complex): alternate days. Even dates (26, 28, 30, 2) = SIMPLE (one rule, one question, few objects); odd dates (27, 29, 1) = COMPLEX (many colors/teams, elimination, countries, multi-stage). All 3 daily ideas must match that day's type. Tag each Video log row with [simple]/[complex]. Monday review compares avg views, avg watch time and comments per type and decides the direction.
 - 2026-11-30 (week 2 review): Metricool still shows ~0 data – TikTok 0 views on all posts (incl. hand-posted warm-up ones so far), YouTube per-video views not reported, Instagram disconnected since 25 Nov (Reels fail). Not enough data to decide simple vs complex yet; keep experiment to 2 Dec. Action: reconnect Instagram in Metricool; verify YouTube views directly in Studio.
+- 2026-12-02: TikTok warm-up check – Metricool still shows 0 views on every TikTok post (hand-posted ones included) → keep autoPublish=false for TikTok; re-check at the Monday review.
 - (add findings here: which ideas/hooks/lengths performed best, which reply styles got likes/replies)
 
 ## Comment reply log
