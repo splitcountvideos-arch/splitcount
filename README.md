@@ -9,6 +9,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `crown_survival.py` crown survival / lava arc (`python3 generator/crown_survival.py OUT SEED N GROW [--dry]`; seed search via --dry)
   - `sound_barrier.py` speeds up every bounce until Mach 1 (`V0=10 RATE=1.25 python3 generator/sound_barrier.py OUT SEED [--long] [--dry]`; long: `PXA=750 PXB=600 V0=5 RATE=1.045 … --long`)
   - `floor_smash.py` every bounce cracks the floor, 10 floors of stronger materials (`G=4000 HOP=300 HPS=1,1,2,... python3 generator/floor_smash.py OUT SEED [--long] [--dry]`)
+  - `battle_royale_2.py` PART 2: 24 country balls (`Z0=3 ZR=22 RMIN=170 python3 generator/battle_royale_2.py OUT SEED 0.06 50`; long: `Z0=25 ZR=2.6 RMIN=200 … OUT 61 0.025 20 --long`; seed search via --dry)
   - `wall_trap.py` every bounce leaves a wall, free space shrinks until trapped (`SPEED=300 python3 generator/wall_trap.py OUT 1 [--dry]`; long: `LIFE=3.5 SPEED=300 … OUT 30 --long`, walls vanish after LIFE s)
   - `plinko.py` plinko race: N balls through a peg board into 7 colored cups, sweeping dropper keeps it close (`python3 generator/plinko.py OUT SEED [--long] [--dry]`; seed search via --dry: margin + last lead flip)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
@@ -21,6 +22,15 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
 - **YouTube:** first milestone 500 subs + 3M Shorts views / 90 days (fan funding); ads need 1,000 subs + 20M Shorts views / 90 days from 1 Feb 2027.
 - **Every day a genuinely new rule/idea** – no near-duplicates (YouTube "inauthentic content" policy).
 - **Double down on winners:** if a video clearly outperforms, make a sequel/"part 2" within 1–2 days.
+
+### Winning formula (from data, 2026-12-03 – applies to every idea)
+Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) · 24 Nov 3.4k · 25 Nov 1.8k · 26 Nov 0.6k · 27 Nov 0.4k · 28 Nov 0.1k · 29 Nov 1.4k (sound barrier). ~80 % of all views came from the first two videos.
+1. **Viewer picks a side or a number.** Winners let people bet: a color/country to root for, or a number to guess (2000, 10,000, seconds). "One ball + one rule" ideas (snake, walls, floors) stayed at 0.1–1.8k.
+2. **Hook in the first second:** the goal + the question on screen at 0:00 (e.g. "PART 2: 24 COUNTRIES", "How fast to 2000?").
+3. **A debatable moment:** something people can argue about ("it's a bug", "unfair", close finish) → comments → a comment-driven follow-up.
+4. **Rotate the two winning families** – battle royale (colors/countries/teams, elimination) and split/multiply count-up – with at least 2 of every 3 days from these families (each time with a genuinely new twist: new teams, new rule, new arena – never a re-render).
+5. **Short version 15–22 s, result in the last 2–4 s**, then a short outro (loop-friendly). Long version: final duel / decision between 0:55 and 1:05.
+6. Every 3rd day may be a wildcard (new rule), but it must still satisfy 1–3.
 - **Weekly review (Mondays):** pull Metricool analytics, compare platforms and ideas, adjust.
 
 ## Daily flow
@@ -56,6 +66,8 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
 | 2026-12-02 | [simple] TikTok long: wall trap, walls vanish after 3.5 s – free until 1:00? 68 s, 2 escapes, survives 1:00, trapped at 63.47 s (LIFE=3.5 SPEED=300 seed 30) (Marley pick) | EN |
 | 2026-12-03 | Plinko race: 700 balls, 7 cups – short 19 s, YELLOW wins by 2, 16 lead changes (seed 14) – `generator/plinko.py` (Marley pick) | EN |
 | 2026-12-03 | TikTok long: plinko, 3,000 balls – 67 s, 30 lead changes, last flip at 1:01.2, RED wins by 1 (seed 5) (Marley pick) | EN |
+| 2026-12-04 | Battle Royale PART 2: 24 country balls, bigger eats smaller, zone closes – short 21.7 s, NGA beats IND, final duel 13.2→17.6 s (Z0=3 ZR=22 RMIN=170 seed 7 BITE .06 TAKE0 50) – `generator/battle_royale_2.py` (sequel of top performer, strategy revision; made 3 Dec) | EN |
+| 2026-12-04 | TikTok long: Battle Royale PART 2, 69.5 s, top 5 at 0:29, final duel from 0:57, IND beats USA at 1:05.5 (Z0=25 ZR=2.6 RMIN=200 seed 61 BITE .025 TAKE0 20) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
@@ -65,6 +77,9 @@ Keep all text and the main action between y ≈ 150 and y ≈ 1500 (of 1920). Ci
 When a comment sparks an idea, add it here; the daily idea session offers the top item as one of its 3 ideas and removes it once made.
 - [done 2026-11-24] 'It's a bug' → no-cheating version (split_fair.py)
 - [done 2026-11-25] MVP ball crown → follow one 'hero' ball through a whole video (crown_survival.py)
+- [done 2026-12-04] Sequel of the top performer: Battle Royale PART 2 – 24 countries (battle_royale_2.py)
+- Sequel of split 2000 (top performer #2): new twist, e.g. "Split PART 2: every split ball gets a country/color – which color reaches 1,000 first?" or "2000 → 10,000 with 2 balls racing"
+- Battle royale variant: teams (4 teams × 6 balls) – which TEAM survives? (comment your team)
 
 ## Learnings (keep updated)
 Living notes on what works. Update after every weekly review and every comment session.
@@ -73,9 +88,11 @@ Living notes on what works. Update after every weekly review and every comment s
 - 2026-11-24: First comments came on YouTube. A 'this is a bug' comment started a 5-reply debate → debates drive engagement. Idea queued: 'no-cheating' version (wall-hit cooldown so sliding balls don't split every frame).
 - Tech: replying in YouTube Studio via the built-in browser – typing doesn't reach the textarea; use find('Yanıt ekleyin') → form_input on the textbox, then click the 'Yanıtla' button that follows 'İptal'.
 - 2026-11-24: TikTok shows 0 views on API-posted videos (new account posted via scheduler from day 1 → likely flagged). Warm-up until 2026-12-01: Marley uses TikTok normally 10–15 min/day; TikTok posts go out with autoPublish=false (Metricool push → Marley posts in the TikTok app, optionally adds a trending sound at low volume). Re-evaluate on 2026-12-02.
-- EXPERIMENT 2026-11-26 → 2026-12-02 (simple vs complex): alternate days. Even dates (26, 28, 30, 2) = SIMPLE (one rule, one question, few objects); odd dates (27, 29, 1) = COMPLEX (many colors/teams, elimination, countries, multi-stage). All 3 daily ideas must match that day's type. Tag each Video log row with [simple]/[complex]. Monday review compares avg views, avg watch time and comments per type and decides the direction.
+- (ended) EXPERIMENT 2026-11-26 → 2026-12-02 (simple vs complex): alternate days. Even dates (26, 28, 30, 2) = SIMPLE (one rule, one question, few objects); odd dates (27, 29, 1) = COMPLEX (many colors/teams, elimination, countries, multi-stage). All 3 daily ideas must match that day's type. Tag each Video log row with [simple]/[complex]. Monday review compares avg views, avg watch time and comments per type and decides the direction.
 - 2026-11-30 (week 2 review): Metricool still shows ~0 data – TikTok 0 views on all posts (incl. hand-posted warm-up ones so far), YouTube per-video views not reported, Instagram disconnected since 25 Nov (Reels fail). Not enough data to decide simple vs complex yet; keep experiment to 2 Dec. Action: reconnect Instagram in Metricool; verify YouTube views directly in Studio.
 - 2026-12-02: TikTok warm-up check – Metricool still shows 0 views on every TikTok post (hand-posted ones included) → keep autoPublish=false for TikTok; re-check at the Monday review.
+- 2026-12-03 (strategy revision): simple-vs-complex experiment inconclusive (one winner each type). What matters is whether viewers can **pick a side or guess a number** → see "Winning formula" under Strategy. The two winners (split 2000, 12-color battle royale) never got a sequel – fixed: Battle Royale PART 2 (24 countries) made on 3 Dec, scheduled 4 Dec. Metricool doesn't report per-video YouTube views (YTVV/YTVP empty) → weekly review uses daily channel views (YTEV02) mapped to that day's video, and Studio numbers when the desktop browser is available.
+- 2026-12-03: TikTok still 0 views on every post after 10+ days (also hand-posted) → not a warm-up problem; Marley to check the TikTok account itself (restrictions/violations, account type) before more effort goes into TikTok. Keep autoPublish=false until then.
 - (add findings here: which ideas/hooks/lengths performed best, which reply styles got likes/replies)
 
 ## Comment reply log
