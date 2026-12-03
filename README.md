@@ -10,6 +10,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `sound_barrier.py` speeds up every bounce until Mach 1 (`V0=10 RATE=1.25 python3 generator/sound_barrier.py OUT SEED [--long] [--dry]`; long: `PXA=750 PXB=600 V0=5 RATE=1.045 … --long`)
   - `floor_smash.py` every bounce cracks the floor, 10 floors of stronger materials (`G=4000 HOP=300 HPS=1,1,2,... python3 generator/floor_smash.py OUT SEED [--long] [--dry]`)
   - `wall_trap.py` every bounce leaves a wall, free space shrinks until trapped (`SPEED=300 python3 generator/wall_trap.py OUT 1 [--dry]`; long: `LIFE=3.5 SPEED=300 … OUT 30 --long`, walls vanish after LIFE s)
+  - `plinko.py` plinko race: N balls through a peg board into 7 colored cups, sweeping dropper keeps it close (`python3 generator/plinko.py OUT SEED [--long] [--dry]`; seed search via --dry: margin + last lead flip)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
 - `assets/` – profile picture, banner, watermark
@@ -53,6 +54,8 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
 | 2026-12-01 | [complex] TikTok long: wall paint, who owns most wall at 1:00? 65 s, IND 20.7% vs JPN 20.0%, last lead flip 59.7 s (seed 4) (Marley pick) | EN |
 | 2026-12-02 | [simple] Wall trap: every bounce leaves a wall – trapped at 13.97 s, 20 walls – short 17 s (SPEED=300 seed 1) – `generator/wall_trap.py` (Marley pick) | EN |
 | 2026-12-02 | [simple] TikTok long: wall trap, walls vanish after 3.5 s – free until 1:00? 68 s, 2 escapes, survives 1:00, trapped at 63.47 s (LIFE=3.5 SPEED=300 seed 30) (Marley pick) | EN |
+| 2026-12-03 | Plinko race: 700 balls, 7 cups – short 19 s, YELLOW wins by 2, 16 lead changes (seed 14) – `generator/plinko.py` (Marley pick) | EN |
+| 2026-12-03 | TikTok long: plinko, 3,000 balls – 67 s, 30 lead changes, last flip at 1:01.2, RED wins by 1 (seed 5) (Marley pick) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
