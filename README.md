@@ -13,6 +13,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `wall_trap.py` every bounce leaves a wall, free space shrinks until trapped (`SPEED=300 python3 generator/wall_trap.py OUT 1 [--dry]`; long: `LIFE=3.5 SPEED=300 … OUT 30 --long`, walls vanish after LIFE s)
   - `plinko.py` plinko race: N balls through a peg board into 7 colored cups, sweeping dropper keeps it close (`python3 generator/plinko.py OUT SEED [--long] [--dry]`; seed search via --dry: margin + last lead flip)
   - `split_race.py` Split PART 2 country race: clones keep their country, first to TARGET wins (`P=0.55 COOL=0.3 python3 generator/split_race.py OUT SEED 1000`; long: `P=0.13 … --long`; seed search via --dry)
+  - `team_royale.py` team battle royale: 4 teams × 6 balls, teammates don't eat each other, last team wins (`Z0=3 ZR=22 RMIN=170 python3 generator/team_royale.py OUT SEED 0.06 50`; long: `Z0=30 ZR=4 RMIN=160 BASE=260 … OUT 28 0.02 15 --long`; seed search via --dry)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
 - `assets/` – profile picture, banner, watermark
@@ -71,6 +72,8 @@ Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) 
 | 2026-12-04 | TikTok long: Battle Royale PART 2, 69.5 s, top 5 at 0:29, final duel from 0:57, IND beats USA at 1:05.5 (Z0=25 ZR=2.6 RMIN=200 seed 61 BITE .025 TAKE0 20) | EN |
 | 2026-12-05 | Split PART 2: 8 country balls, every split keeps its country – first to 1,000 – short 21.7 s, GER 1,000 vs BRA 994, last lead flip 17.8 s (P=0.55 COOL=0.3 seed 3) – `generator/split_race.py` (otomatik seçim) | EN |
 | 2026-12-05 | TikTok long: split country race to 1,000, 70.8 s, 13 lead changes, GER beats TUR 1,000–959 at 1:05.8, last flip 1:03.1 (P=0.13 seed 29) (otomatik seçim) | EN |
+| 2026-12-06 | Team Battle Royale: 4 teams × 6 balls, last team wins – short 21.6 s, GREEN wins with 1 ball left at 17.5 s, 14 lead changes (Z0=3 ZR=22 RMIN=170 seed 7 BITE .06 TAKE0 50) – `generator/team_royale.py` (otomatik seçim) | EN |
+| 2026-12-06 | TikTok long: Team Battle Royale, 68.7 s, last RED ball vs BLUE team from 0:35, RED comeback wins at 1:04.7 (Z0=30 ZR=4 RMIN=160 BASE=260 seed 28 BITE .02 TAKE0 15) (otomatik seçim) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
@@ -82,7 +85,7 @@ When a comment sparks an idea, add it here; the daily idea session offers the to
 - [done 2026-11-25] MVP ball crown → follow one 'hero' ball through a whole video (crown_survival.py)
 - [done 2026-12-04] Sequel of the top performer: Battle Royale PART 2 – 24 countries (battle_royale_2.py)
 - [done 2026-12-05] Sequel of split 2000 (top performer #2): new twist, e.g. "Split PART 2: every split ball gets a country/color – which color reaches 1,000 first?" or "2000 → 10,000 with 2 balls racing"
-- Battle royale variant: teams (4 teams × 6 balls) – which TEAM survives? (comment your team)
+- [done 2026-12-06] Battle royale variant: teams (4 teams × 6 balls) – which TEAM survives? (comment your team)
 
 ## Learnings (keep updated)
 Living notes on what works. Update after every weekly review and every comment session.
