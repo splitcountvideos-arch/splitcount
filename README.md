@@ -104,6 +104,7 @@ Living notes on what works. Update after every weekly review and every comment s
 - 2026-12-03: TikTok still 0 views on every post after 10+ days (also hand-posted) → not a warm-up problem; Marley to check the TikTok account itself (restrictions/violations, account type) before more effort goes into TikTok. Keep autoPublish=false until then.
 - 2026-12-07 (week 3 review): YouTube daily views flat at 1.2–1.4k (29 Nov–2 Dec), 3 Dec 0.2k, BR PART 2 (4 Dec) week best at 1.8k – sequels of winners do better than one-ball ideas but far from the 9–20k originals → keep winning formula, push stronger hooks/new arenas. TikTok + Instagram still no data in Metricool (TikTok 0 views, IG disconnected) → YouTube is the only measurable channel.
 - 2026-12-07: A viewer called our long, polished reply a "chatgpt ahh response" → replies must be SHORT (≤ 8 words), lowercase-casual, slang ok, one emoji, no em dashes, no explanations. Viewers comment their color/country pick → always ask them to pick for the next one.
+- 2026-12-07 stats (YouTube Studio): first short (9 s, single rule) 30.3k views/12 comments = outlier; all others 17–23 s sit at ~0.9–1.45k (snake 272 = flop). Simple-rule days avg ~1.37k vs complex ~1.07k → keep SIMPLE, and test 8–12 s shorts (loops/replays likely drove the 30k). TikTok: only the 2 API posts exist (0 views); notification-mode posts were never actually published in the app → TikTok effectively inactive since 23 Nov.
 - (add findings here: which ideas/hooks/lengths performed best, which reply styles got likes/replies)
 
 ## Comment reply log
