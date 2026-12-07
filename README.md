@@ -90,6 +90,9 @@ When a comment sparks an idea, add it here; the daily idea session offers the to
 - [done 2026-12-05] Sequel of split 2000 (top performer #2): new twist, e.g. "Split PART 2: every split ball gets a country/color – which color reaches 1,000 first?" or "2000 → 10,000 with 2 balls racing"
 - [done 2026-12-06] Battle royale variant: teams (4 teams × 6 balls) – which TEAM survives? (comment your team)
 
+## Current strategy
+See `state/strategy_log.md` → "Current strategy" (updated by the Sunday review). Daily/fallback tasks must follow it.
+
 ## Learnings (keep updated)
 Living notes on what works. Update after every weekly review and every comment session.
 - Comments: prefer short, playful replies that ask a follow-up question ("What should we simulate next?") – questions keep threads alive.
