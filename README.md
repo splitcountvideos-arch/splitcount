@@ -15,6 +15,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `split_race.py` Split PART 2 country race: clones keep their country, first to TARGET wins (`P=0.55 COOL=0.3 python3 generator/split_race.py OUT SEED 1000`; long: `P=0.13 … --long`; seed search via --dry)
   - `team_royale.py` team battle royale: 4 teams × 6 balls, teammates don't eat each other, last team wins (`Z0=3 ZR=22 RMIN=170 python3 generator/team_royale.py OUT SEED 0.06 50`; long: `Z0=30 ZR=4 RMIN=160 BASE=260 … OUT 28 0.02 15 --long`; seed search via --dry)
   - `world_cup.py` World Cup knockout: 16 country balls, 1v1 matches in mini-arenas, R16 → QF → SF → final (`python3 generator/world_cup.py OUT SEED [--long] [--dry]`; defaults tuned: short seed 13, long seed 18; seed search via --dry: final flips)
+  - `grow_race.py` grow race: every wall hit = bigger, squeezed balls pop, last color fills the circle (`GROW=10 python3 generator/grow_race.py OUT SEED [--dry]`; seed 11 → 11.6 s)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
 - `assets/` – profile picture, banner, watermark
@@ -77,6 +78,7 @@ Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) 
 | 2026-12-06 | TikTok long: Team Battle Royale, 68.7 s, last RED ball vs BLUE team from 0:35, RED comeback wins at 1:04.7 (Z0=30 ZR=4 RMIN=160 BASE=260 seed 28 BITE .02 TAKE0 15) (otomatik seçim) | EN |
 | 2026-12-07 | World Cup Battle Royale: 16 country balls, 1v1 knockout in mini-arenas – short 21.5 s, final POR vs ARG (7 lead flips), POR wins the cup at 17.9 s (seed 13) – `generator/world_cup.py` (otomatik seçim) | EN |
 | 2026-12-07 | TikTok long: World Cup knockout, 67.3 s, final FRA vs BRA from 0:42 with 10 lead flips, FRA wins at 1:03.7 (seed 18) (otomatik seçim) | EN |
+| 2026-12-08 | Grow race: 6 color balls, every wall hit = bigger, squeezed balls POP, last color fills the circle – short 11.6 s (loop ending), PURPLE wins, 4 lead flips, pops 7.8–9.2 s (GROW=10 seed 11) – `generator/grow_race.py` (Marley pick) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
