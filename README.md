@@ -17,6 +17,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `world_cup.py` World Cup knockout: 16 country balls, 1v1 matches in mini-arenas, R16 → QF → SF → final (`python3 generator/world_cup.py OUT SEED [--long] [--dry]`; defaults tuned: short seed 13, long seed 18; seed search via --dry: final flips)
   - `grow_race.py` grow race: every wall hit = bigger, squeezed balls pop, last color fills the circle (`GROW=10 python3 generator/grow_race.py OUT SEED [--dry]`; seed 11 → 11.6 s)
   - `color_flip.py` color flip: red vs blue, the hitter flips the other ball's color, first to all 20 (`python3 generator/color_flip.py OUT SEED [--dry]`; seed 11 → 10.2 s)
+  - `escape_gap.py` escape the gap: 6 country balls, spinning circle with one gap, first one out wins (`GAP=22 python3 generator/escape_gap.py OUT SEED [--dry]`; seed 41 → 10.3 s)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
 - `assets/` – profile picture, banner, watermark
@@ -82,6 +83,7 @@ Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) 
 | 2026-12-08 | Grow race: 6 color balls, every wall hit = bigger, squeezed balls POP, last color fills the circle – short 11.6 s (loop ending), PURPLE wins, 4 lead flips, pops 7.8–9.2 s (GROW=10 seed 11) – `generator/grow_race.py` (Marley pick) | EN |
 | 2026-12-09 | Color flip: 10 RED vs 10 BLUE, the ball that hits flips the other's color – who takes all 20? – short 10.2 s (loop ending), tied 10–10 late, 3 lead flips, RED takes all at 8.2 s (seed 11) – `generator/color_flip.py` (otomatik seçim) | EN |
 | 2026-12-10 | Black hole: 6 color balls, a growing black hole in the middle eats every ball it touches – which color survives? – short 11.2 s (loop ending), final duel YELLOW vs ORANGE 5.4→9.2 s, YELLOW survives (SPEED=560 BH0=40 TGROW=18 GROW=12 seed 15) – `generator/black_hole.py` (Marley pick) | EN |
+| 2026-12-11 | Escape the gap: 6 country balls in a circle with one spinning gap – which country escapes first? – short 10.3 s (loop ending), USA escapes at 8.2 s (GAP=22 seed 41) – `generator/escape_gap.py` (Marley pick) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
