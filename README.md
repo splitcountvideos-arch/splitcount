@@ -85,7 +85,7 @@ Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) 
 | 2026-12-09 | Color flip: 10 RED vs 10 BLUE, the ball that hits flips the other's color – who takes all 20? – short 10.2 s (loop ending), tied 10–10 late, 3 lead flips, RED takes all at 8.2 s (seed 11) – `generator/color_flip.py` (otomatik seçim) | EN |
 | 2026-12-10 | Black hole: 6 color balls, a growing black hole in the middle eats every ball it touches – which color survives? – short 11.2 s (loop ending), final duel YELLOW vs ORANGE 5.4→9.2 s, YELLOW survives (SPEED=560 BH0=40 TGROW=18 GROW=12 seed 15) – `generator/black_hole.py` (Marley pick) | EN |
 | 2026-12-11 | Escape the gap: 6 country balls in a circle with one spinning gap – which country escapes first? – short 10.3 s (loop ending), USA escapes at 8.2 s (GAP=22 seed 41) – `generator/escape_gap.py` (Marley pick) | EN |
-| 2026-12-12 | Hot potato: 8 country balls, every touch passes the BOMB, boom every 1.3 s – which country survives? – short 11.6 s (loop ending), 14 passes, final duel BRA vs GER, BRA survives at 9.6 s (FUSE=1.3 seed 30) – `generator/hot_potato.py` (otomatik seçim) | EN |
+| 2026-12-12 | Hot potato: 8 country balls, every touch passes the BOMB, boom every 1.3 s – which country survives? – short 11.6 s (loop ending), 14 passes, final duel BRA vs GER, BRA survives at 9.6 s (FUSE=1.3 seed 30) – `generator/hot_potato.py` (otomatik seçim; Marley later picked the same idea) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
