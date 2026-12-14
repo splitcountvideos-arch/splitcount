@@ -19,6 +19,7 @@ Daily physics-simulation Shorts for YouTube, TikTok and Instagram.
   - `color_flip.py` color flip: red vs blue, the hitter flips the other ball's color, first to all 20 (`python3 generator/color_flip.py OUT SEED [--dry]`; seed 11 → 10.2 s)
   - `escape_gap.py` escape the gap: 6 country balls, spinning circle with one gap, first one out wins (`GAP=22 python3 generator/escape_gap.py OUT SEED [--dry]`; seed 41 → 10.3 s)
   - `hot_potato.py` hot potato: 8 country balls, every touch passes the bomb, boom every FUSE s, last one wins (`FUSE=1.3 python3 generator/hot_potato.py OUT SEED [--dry]`; seed 30 → 11.6 s)
+  - `rising_lava.py` rising lava: 6 country balls, lava rises, touch = pop, last above wins (`SPEED=230 V0=18 ACC=7 LY0=1240 python3 generator/rising_lava.py OUT SEED [--dry]`; seed 95 → 9.0 s)
   - `hp_battle.py` HP battle: 6 color balls, 10 HP each, every wall hit = -1 HP, 0 HP = pop, last color wins (`SPEED=760 HP=10 python3 generator/hp_battle.py OUT SEED [--dry]`; seed 24 → 9.8 s)
   - `split_sim.py` short version · `split_long.py` TikTok long version (`python3 generator/split_long.py OUT.mp4 0.165`)
 - `videos/` – finished videos, named `YYYY-MM-DD_<idea>_<LANG>.mp4`
@@ -88,6 +89,7 @@ Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) 
 | 2026-12-11 | Escape the gap: 6 country balls in a circle with one spinning gap – which country escapes first? – short 10.3 s (loop ending), USA escapes at 8.2 s (GAP=22 seed 41) – `generator/escape_gap.py` (Marley pick) | EN |
 | 2026-12-12 | Hot potato: 8 country balls, every touch passes the BOMB, boom every 1.3 s – which country survives? – short 11.6 s (loop ending), 14 passes, final duel BRA vs GER, BRA survives at 9.6 s (FUSE=1.3 seed 30) – `generator/hot_potato.py` (otomatik seçim; Marley later picked the same idea) | EN |
 | 2026-12-13 | HP battle: 6 color balls, 10 HP each, every wall hit = -1 HP – which color survives last? – short 9.8 s (loop ending), 6 lead flips, final duel PURPLE vs GREEN both at 1 HP, PURPLE survives at 7.8 s (seed 24) – `generator/hp_battle.py` (otomatik seçim) | EN |
+| 2026-12-14 | Rising lava: 6 country balls bounce, lava rises from the bottom – which country survives longest? – short 9.0 s (loop ending), pops at 0.9/1.9/3.7/5.6 s, final duel IND vs TUR, IND survives at 6.8 s (SPEED=230 V0=18 ACC=7 LY0=1240 seed 95) – `generator/rising_lava.py` (otomatik seçim) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
