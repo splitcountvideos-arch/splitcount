@@ -93,6 +93,7 @@ Channel views per day: 22 Nov 9.2k (split 2000) · 23 Nov 20.4k (battle royale) 
 | 2026-12-14 | Rising lava: 6 country balls bounce, lava rises from the bottom – which country survives longest? – short 9.0 s (loop ending), pops at 0.9/1.9/3.7/5.6 s, final duel IND vs TUR, IND survives at 6.8 s (SPEED=230 V0=18 ACC=7 LY0=1240 seed 95) – `generator/rising_lava.py` (otomatik seçim) | EN |
 | 2026-12-15 | Tug of war: 40 RED vs 40 BLUE balls push a sliding wall – which side gets crushed? – short 9.7 s (loop ending), 16 lead flips, back at 50% after 4 s, RED crushed at 7.8 s, BLUE wins (K=0.01 FB=1.5 seed 74) – `generator/tug_of_war.py` (otomatik seçim) | EN |
 | 2026-12-16 | Gift catch (Christmas): 6 color balls, gifts fall from the top – first color to 10 gifts wins – short 10.8 s (loop ending), 6 lead flips, PURPLE 10 vs ORANGE 9, last flip at the win 8.8 s (RATE=4.8 seed 30) – `generator/gift_catch.py` (Marley pick, 12-15 idea #3) | EN |
+| 2026-12-17 | Laser sweep: 8 country balls, a spinning laser fires every second, touch = pop – which country survives? – short 10.6 s (loop ending), one pop per shot, final duel IND vs USA, IND survives at 8.6 s (P=1.0 OMEGA=1.2 ACC=0.2 seed 56) – `generator/laser_sweep.py` (Marley pick, 12-17 idea #1) | EN |
 
 ## Layout rule (safe zone)
 Platform UI (username, caption, buttons) covers roughly the bottom 25 % and the right edge of the screen.
