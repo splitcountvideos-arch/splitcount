@@ -130,3 +130,5 @@ Living notes on what works. Update after every weekly review and every comment s
 
 ## Comment reply log
 `state/reply_log.md` – date, platform, video, comment, our reply, reaction (likes/replies) a few days later.
+
+| 2026-12-18…25 | TEASER WEEK (Marley's pick, idea 1 "guess, answer tomorrow"): teaser days freeze before the final with "STOP! Who wins? Answer tomorrow 18:00" (`generator/teaser.py SRC OUT T`), next day = full video. All 8 scheduled in YouTube Studio at 18:00: 18 lava teaser, 19 lava, 20 tug teaser, 21 tug, 22 laser teaser, 23 laser, 24 hot-potato-2 teaser, 25 hot-potato-2 (seed 33, ARG wins). Studio upload tip: set title/description only after going Geri→Ayrıntılar (initial textboxes get overwritten); date = real click in calendar. | EN |
