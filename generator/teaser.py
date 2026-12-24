@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 src,out,T=sys.argv[1],sys.argv[2],float(sys.argv[3]); FZ=float(sys.argv[4]) if len(sys.argv)>4 else 2.5
 B='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 ov=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(ov)
-d.rounded_rectangle([40,120,1040,345],radius=40,fill=(10,10,20,250),outline=(255,210,60,255),width=8)
+d.rounded_rectangle([40,120,1040,int(__import__("os").environ.get("BOXB","345"))],radius=40,fill=(10,10,20,250),outline=(255,210,60,255),width=8)
 def c(t,y,s,col):
     f=ImageFont.truetype(B,s); w=d.textlength(t,font=f); d.text(((1080-w)/2,y),t,font=f,fill=col)
 c('STOP! Who wins?',140,88,(255,255,255,255)); c('Answer tomorrow 18:00',258,58,(255,210,60,255))

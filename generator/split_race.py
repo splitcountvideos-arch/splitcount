@@ -69,7 +69,7 @@ while True:
         for i in range(N):
             col=C[i][1]
             for p in pos[team==i]: dr.ellipse([p[0]-br,p[1]-br,p[0]+br,p[1]+br],fill=col)
-        text(dr,165,"SPLIT PART 2: 8 COUNTRIES",62,(255,210,60))
+        text(dr,165,os.environ.get("TITLE","SPLIT PART 2: 8 COUNTRIES"),62,(255,210,60))
         text(dr,235,"Every split keeps its country",46,(255,255,255))
         text(dr,295,f"Who hits {TARGET:,} first?",46,(200,200,220))
         tt=t if live else done

@@ -3,7 +3,8 @@ TX=json.loads(sys.argv[1]); OUT=sys.argv[2]
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS,DUR=1080,1920,30,22
 CX,CY,R=W/2,900,400
-MAX=2000
+import os
+MAX=int(os.environ.get('MAX','2000'))
 rng=np.random.default_rng(7)
 pos=np.array([[CX,CY-150.0]]); vel=np.array([[260.0,-120.0]]); hue=np.array([0.0])
 g=np.array([0,500.0]); dt=1/FPS; sub=4
@@ -47,6 +48,9 @@ for fr in range(FPS*DUR):
     dr.text((W/2,390),f"{len(pos)}",font=font,anchor="mm",fill=(255,255,255))
     dr.text((W/2,1370),TX["q"],font=f3,anchor="mm",fill=(200,200,220))
     dr.text((W/2,1445),(f"{t:4.1f} {TX['s']}" if done is None else TX["done"].format(done)),font=f3,anchor="mm",fill=(120,220,140))
+    if done is not None and TX.get("big"):
+        fb=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",112); bx=dr.textbbox((W/2,CY),TX["big"],font=fb,anchor="mm"); dr.rounded_rectangle([bx[0]-30,bx[1]-25,bx[2]+30,bx[3]+25],radius=30,fill=(12,12,20),outline=(255,210,60),width=6)
+        dr.text((W/2,CY),TX["big"],font=fb,anchor="mm",fill=(255,210,60))
     ff.stdin.write(img.tobytes())
 ff.stdin.close(); ff.wait()
 a=np.clip(audio,-1,1); 
